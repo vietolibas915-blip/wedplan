@@ -1,0 +1,1 @@
+Supabase schema foundation is in supabase-schema.sql. The current Phase 1 frontend is local-only; authentication and cross-device cloud sync are future work. Do not use a service-role key in browser code.
